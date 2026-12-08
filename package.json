@@ -1,9 +1,12 @@
 {
   "name": "unihub",
-  "version": "1.0.0",
-  "description": "UniHub — Peer-to-peer campus second-hand marketplace",
+  "version": "1.1.0",
+  "private": true,
+  "description": "UniHub campus marketplace demo",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js"
+    "start": "node server.js",
+    "dev": "node server.js",
+    "check": "node --check server.js && node --check app.js && node --check 'api/[...path].js'"
   }
 }
